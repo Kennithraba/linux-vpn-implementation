@@ -1,4 +1,5 @@
 # Linux VPN Implementation & Secure Remote Administration
+
 ## Overview
 
 Final project in Advanced Linux Administration at ECPI consisted of making a technical walkthrough on installing, configuring, and operating two Linux services.
@@ -139,4 +140,9 @@ This experience strengthened my understanding of Linux package management, depen
 
 This project was submitted as a 29-page walkthrough documenting the installation process, configurations, certificate generations, and successful connection verification.
 
-Supporting doc and sanitized screenshots will be included within the repository.
+Supporting technical documentation and 19 sanitized screenshots are included within this repository.
+
+### Implementation Walkthroughs
+
+- [strongSwan IKEv2/IPsec VPN Implementation](documentation/strongswan-setup.md)
+- [Tailscale VPN Implementation and Secure Remote Administration](documentation/tailscale-setup.md)
